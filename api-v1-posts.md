@@ -4,6 +4,7 @@
 ##### GET /api/v1/posts
 ##### GET http://localhost:3001/api/v1/posts
 
+#### Response (200):
 ```
 {
     "posts": [
@@ -53,6 +54,8 @@
 ##### GET /api/v1/posts/:postId
 ##### GET http://localhost:3001/api/v1/posts/2002
 
+#### Response (200):
+
 ```
 {
     "replies": [
@@ -86,4 +89,68 @@
 
 ***
 
+
 # POST ROUTES
+
+## POST submit a new post
+##### POST /api/v1/posts
+##### POST http://localhost:3001/api/v1/posts
+
+#### POST Body:
+```
+{
+    "postData":
+        {
+            "userId": 1000,
+            "displayName": "CCAPIPost",
+            "title": "CC API Post 1 Test",
+            "body": "CC API Post 1 Test Body Content"
+        }
+}
+
+```
+
+#### Response (201):
+```
+{
+    "postData":
+        {
+            "userId": 1000,
+            "displayName": "CCAPIPost",
+            "title": "CC API Post 1 Test",
+            "body": "CC API Post 1 Test Body Content"
+        }
+}
+
+```
+
+***
+
+## POST submit a reply to a post
+##### POST /api/v1/posts/reply
+##### POST http://localhost:3001/api/v1/posts/reply
+
+#### POST Body:
+```
+{
+    "replyData":
+        {
+        	  "postId": 2000,
+            "userId": 1000,
+            "displayName": "WWAPIReply",
+            "text": "WW API Reply 1 Test Text Content"
+        }
+}
+
+
+```
+
+#### Response (201):
+```
+{
+    "ok": true
+}
+
+```
+
+***
