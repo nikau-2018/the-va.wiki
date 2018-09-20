@@ -1,8 +1,8 @@
 # GET ROUTES
 
-## GET array of all posts
-##### GET /api/v1/posts
-##### GET http://localhost:3001/api/v1/posts
+## GET Retrieve array of all posts
+#### GET /api/v1/posts
+#### GET http://localhost:3001/api/v1/posts
 
 #### Response (200):
 ```
@@ -50,9 +50,9 @@
 
 ***
 
-## GET array of replies for a given postId
-##### GET /api/v1/posts/:postId
-##### GET http://localhost:3001/api/v1/posts/2002
+## GET Retrieve array of replies for a post
+#### GET /api/v1/posts/:postId
+#### GET http://localhost:3001/api/v1/posts/2002
 
 #### Response (200):
 
@@ -92,9 +92,9 @@
 
 # POST ROUTES
 
-## POST submit a new post
-##### POST /api/v1/posts
-##### POST http://localhost:3001/api/v1/posts
+## POST Submit a new post
+#### POST /api/v1/posts
+#### POST http://localhost:3001/api/v1/posts
 
 #### POST Body:
 ```
@@ -126,9 +126,9 @@
 
 ***
 
-## POST submit a reply to a post
-##### POST /api/v1/posts/reply
-##### POST http://localhost:3001/api/v1/posts/reply
+## POST Submit a reply to a post
+#### POST /api/v1/posts/reply
+#### POST http://localhost:3001/api/v1/posts/reply
 
 #### POST Body:
 ```
