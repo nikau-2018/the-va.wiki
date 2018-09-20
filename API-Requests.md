@@ -1,7 +1,8 @@
 # User Posts
 
-## GET list of posts
-### localhost:3001/api/v1/posts/2002
+## GET array of replies for a given postId
+##### /api/v1/posts/:postId
+##### localhost:3001/api/v1/posts/2002
 
 ```
 {
@@ -33,3 +34,5 @@
     ]
 }
 ```
+
+***
