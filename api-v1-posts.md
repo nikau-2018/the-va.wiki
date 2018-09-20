@@ -1,8 +1,8 @@
 # GET ROUTES
 
 ## GET array of all posts
-##### /api/v1/posts
-##### localhost:3001/api/v1/posts
+##### GET /api/v1/posts
+##### GET http://localhost:3001/api/v1/posts
 
 ```
 {
@@ -50,8 +50,8 @@
 ***
 
 ## GET array of replies for a given postId
-##### /api/v1/posts/:postId
-##### localhost:3001/api/v1/posts/2002
+##### GET /api/v1/posts/:postId
+##### GET http://localhost:3001/api/v1/posts/2002
 
 ```
 {
