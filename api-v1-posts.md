@@ -135,7 +135,7 @@
 {
     "replyData":
         {
-        	  "postId": 2000,
+            "postId": 2000,
             "userId": 1000,
             "displayName": "WWAPIReply",
             "text": "WW API Reply 1 Test Text Content"
