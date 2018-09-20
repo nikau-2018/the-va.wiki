@@ -116,13 +116,8 @@
 #### Response (201):
 ```
 {
-    "postData":
-        {
-            "userId": 1000,
-            "displayName": "CCAPIPost",
-            "title": "CC API Post 1 Test",
-            "body": "CC API Post 1 Test Body Content"
-        }
+    "ok": true,
+    "postId": 9999
 }
 
 ```
