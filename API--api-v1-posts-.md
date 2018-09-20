@@ -1,4 +1,4 @@
-# User Posts
+# GET ROUTES
 
 ## GET array of replies for a given postId
 ##### /api/v1/posts/:postId
