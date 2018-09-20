@@ -1,6 +1,6 @@
 # GET ROUTES
 
-## GET Retrieve array of all posts
+## Retrieve array of all posts
 #### GET /api/v1/posts
 #### GET http://localhost:3001/api/v1/posts
 
@@ -50,7 +50,7 @@
 
 ***
 
-## GET Retrieve array of replies for a post
+## Retrieve array of replies for a post
 #### GET /api/v1/posts/:postId
 #### GET http://localhost:3001/api/v1/posts/2002
 
@@ -92,7 +92,7 @@
 
 # POST ROUTES
 
-## POST Submit a new post
+## Submit a new post
 #### POST /api/v1/posts
 #### POST http://localhost:3001/api/v1/posts
 
@@ -126,7 +126,7 @@
 
 ***
 
-## POST Submit a reply to a post
+## Submit a reply to a post
 #### POST /api/v1/posts/reply
 #### POST http://localhost:3001/api/v1/posts/reply
 
