@@ -37,7 +37,7 @@
 #### Response (200):
 ```
 {}
-
+```
 ## POST ROUTES
 ### Create new user record
 #### POST /api/v1/users/register
