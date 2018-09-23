@@ -31,8 +31,8 @@
 }
 ```
 ### Retrieve user by ID
-#### GET /api/v1/users
-#### GET http://localhost:3001/api/v1/users
+#### GET /api/v1/users/user
+#### GET http://localhost:3001/api/v1/users/user
 
 #### Response (200):
 ```
