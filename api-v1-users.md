@@ -50,4 +50,5 @@
     "message": "Authenticated successfully.",
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6e30sImlhdCI6MTUzNzc0NDMyNywiZXhwIjoxNTM3ODMwNzI3fQ.jyy1PMsuvGvx1g8B8IepaWrmFv38Yg5vmCodC9Ri6Hc"
 }
+```
 ***
